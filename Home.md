@@ -2,16 +2,16 @@ Bukkit page: [http://dev.bukkit.org/bukkit-plugins/holographic-displays]
 
 API classes: [https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api]
 
-## API Tutorial
+# API Tutorial
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
 
 
-###1) Use the latest version
+##1) Use the latest version
 When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions.
  
 ***
  
-###2) Check if HolographicDisplays is enabled
+##2) Check if HolographicDisplays is enabled
 To use the API, you have to check if the plugin is enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
 
 
@@ -53,7 +53,7 @@ public void onEnable() {
 
 ***
 
-###3) Start using the API
+##3) Start using the API
 The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the location of a player.
 Example:
 ```java
@@ -61,7 +61,7 @@ Example:
 Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocation(), "This is a test hologram.");
 ```
 
-**Static API methods:**
+####Static API methods
 
 `Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
 * `owner` - Replace this with your plugin's instance.
@@ -73,7 +73,7 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocati
 * Returns a list of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and adding / removing elements will have no effect.
 
 
-**Methods of the class `Hologram` (you can get a `Hologram` with the static API methods):**
+####Methods of the class `Hologram` (you can get a `Hologram` with the static API methods)
 `boolean hologram.update()`
 * Returns false if the entities fail to spawn.
 * Should be used after you modify some lines to update the hologram.
@@ -101,7 +101,7 @@ The following methods can be used to dynamically change the lines, and are self-
 
 ***
 
-###(Optional) Video tutorial
+##(Optional) Video tutorial
 If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays:
 <https://www.youtube.com/watch?v=x5jH-8yNRQY>
 
