@@ -16,7 +16,9 @@ To use the API, you have to check if the plugin is enabled. You can use the foll
 
 
 **Add a soft-dependency to your plugin.yml:**
-`softdepend: [HolographicDisplays]`
+```
+softdepend: [HolographicDisplays]
+```
 _If you use `depend` in place of `softdepend` your users will see an exception at server startup if HolographicDisplays is not enabled, and your `onEnable()` will not be called._
 
 **If HolographicDisplays is strictly required**, you can use the following code:
