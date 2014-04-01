@@ -103,6 +103,6 @@ The following methods can be used to dynamically change the lines, and are self-
 
 ##(Optional) Video tutorial
 If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays:
-[![ScreenShot](https://raw.github.com/GabLeRoux/WebMole/master/ressources/WebMole_Youtube_Video.png)](https://www.youtube.com/watch?v=x5jH-8yNRQY)
+[![ScreenShot](http://img.youtube.com/vi/x5jH-8yNRQY/0.jpg)](https://www.youtube.com/watch?v=x5jH-8yNRQY)
 
 ***
