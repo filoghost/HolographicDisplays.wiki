@@ -4,12 +4,15 @@ Bukkit page: [http://dev.bukkit.org/bukkit-plugins/holographic-displays]
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
 
 
-### Use the latest version
-When using the API, please tell your users to use the **latest version** of HolographicDisplays, because there is no API in the older versions.
+
+###1) Use the latest version
+When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions.
 
 
-### Check if the plugin is enabled
+
+###2) Check if HolographicDisplays is enabled
 To use the API, you have to check if the plugin is enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
+
 
 
 **Add a soft-dependency to your plugin.yml:**
@@ -43,3 +46,42 @@ public void onEnable() {
 	// Rest of the code
 }
 ```
+
+
+
+###3) Start using the API
+The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created.
+Example:
+```java
+// Suppose that "player" is a Player object obtained before.
+Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocation(), "This is a test hologram.");
+```
+
+**Details about the static API methods:**
+`static Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
+* `owner` - Replace this with your plugin's instance.
+* `location` - The location where the first line of the hologram will spawn.
+* `lines` - An array of lines. Can be null.
+
+`static List<Hologram> HolographicDisplaysAPI.getHolograms(Plugin plugin)`
+* `owner` - Replace this with your plugin's instance.
+* `location` - The location where the first line of the hologram will spawn.
+* `lines` - An array of lines. Can be null.
+
+
+The `Hologram` class returned by the method `createHologram(...)` has the following methods:
+`boolean hologram.update()`
+* Returns false if the entities fail to spawn.
+* Should be used after you modify some lines to update the hologram.
+
+`void hologram.hide()`
+* Hides a hologram, but doesn't delete it.
+
+The following methods can be used to edit the lines, and are self-explanatory:
+* `void hologram.addLine(String text)`
+* `void hologram.removeLine(int index)`
+* `void hologram.setLine(int index, String text)`
+* `void hologram.insertLine(int index, String text);`
+* `void hologram.clearLines();`
+
+**Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
