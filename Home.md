@@ -21,6 +21,7 @@ softdepend: [HolographicDisplays]
 ```
 _If you use `depend` in place of `softdepend` your users will see an exception at server startup if HolographicDisplays is not enabled, and your `onEnable()` will not be called._
 
+
 **If HolographicDisplays is strictly required**, you can use the following code:
 ```java
 @Override
