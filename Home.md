@@ -53,24 +53,25 @@ public void onEnable() {
 
 
 ###3) Start using the API
-The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created.
+The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the location of a player.
 Example:
 ```java
 // Suppose that "player" is a Player object obtained before.
 Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocation(), "This is a test hologram.");
 ```
 
-**Details about the static API methods:**
-`static Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
+**Static API methods:**
+`Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
 * `owner` - Replace this with your plugin's instance.
 * `location` - The location where the first line of the hologram will spawn.
 * `lines` - An array of lines. Can be null.
+* Returns the new `Hologram` created.
 
-`static List<Hologram> HolographicDisplaysAPI.getHolograms(Plugin plugin)`
+`List<Hologram> HolographicDisplaysAPI.getHolograms(Plugin plugin)`
 * Returns a list of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and adding / removing elements will have no effect.
 
 
-The `Hologram` class returned by the method `createHologram(...)` has the following methods:
+**Methods of the class `Hologram` (you can get a `Hologram` with the static API methods):**
 `boolean hologram.update()`
 * Returns false if the entities fail to spawn.
 * Should be used after you modify some lines to update the hologram.
@@ -79,9 +80,9 @@ The `Hologram` class returned by the method `createHologram(...)` has the follow
 * Hides a hologram, but doesn't delete it.
 
 `hologram.delete()`
-* Deletes a hologram permanently, and hides it. In the future using again update() will have no effect.
+* Deletes a hologram permanently, and hides it. In the future using again update() will have no effect or will throw an exception. After calling this method, you should remove all the references to the hologram.
 
-The following methods can be used to edit the lines, and are self-explanatory:
+The following methods can be used to dynamically change the lines, and are self-explanatory:
 * `hologram.addLine(String text)`
 * `hologram.removeLine(int index)`
 * `hologram.setLine(int index, String text)`
@@ -89,3 +90,9 @@ The following methods can be used to edit the lines, and are self-explanatory:
 * `hologram.clearLines();`
 
 **Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
+
+`List<String> hologram.getLines()`
+* Returns a copy of the lines of a hologram.
+
+`int hologram.getLinesLength()`
+* Returns the amount of lines in a hologram.
