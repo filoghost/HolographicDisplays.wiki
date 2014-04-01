@@ -2,7 +2,7 @@ Bukkit page: [http://dev.bukkit.org/bukkit-plugins/holographic-displays]
 
 API classes: [https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api]
 
-## API Tutorial
+# API Tutorial
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
  
  
