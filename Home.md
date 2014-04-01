@@ -67,9 +67,7 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocati
 * `lines` - An array of lines. Can be null.
 
 `static List<Hologram> HolographicDisplaysAPI.getHolograms(Plugin plugin)`
-* `owner` - Replace this with your plugin's instance.
-* `location` - The location where the first line of the hologram will spawn.
-* `lines` - An array of lines. Can be null.
+* Returns a list of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and adding / removing elements will have no effect.
 
 
 The `Hologram` class returned by the method `createHologram(...)` has the following methods:
@@ -77,14 +75,17 @@ The `Hologram` class returned by the method `createHologram(...)` has the follow
 * Returns false if the entities fail to spawn.
 * Should be used after you modify some lines to update the hologram.
 
-`void hologram.hide()`
+`hologram.hide()`
 * Hides a hologram, but doesn't delete it.
 
+`hologram.delete()`
+* Deletes a hologram permanently, and hides it. In the future using again update() will have no effect.
+
 The following methods can be used to edit the lines, and are self-explanatory:
-* `void hologram.addLine(String text)`
-* `void hologram.removeLine(int index)`
-* `void hologram.setLine(int index, String text)`
-* `void hologram.insertLine(int index, String text);`
-* `void hologram.clearLines();`
+* `hologram.addLine(String text)`
+* `hologram.removeLine(int index)`
+* `hologram.setLine(int index, String text)`
+* `hologram.insertLine(int index, String text);`
+* `hologram.clearLines();`
 
 **Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
