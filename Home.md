@@ -5,11 +5,11 @@ API classes: [https://github.com/filoghost/HolographicDisplays/tree/master/Holog
 ## API Tutorial
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
 
-***
+
 ###1) Use the latest version
 When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions.
  
- 
+***
  
 ###2) Check if HolographicDisplays is enabled
 To use the API, you have to check if the plugin is enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
@@ -51,7 +51,7 @@ public void onEnable() {
 }
 ```
 
-
+***
 
 ###3) Start using the API
 The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the location of a player.
@@ -98,3 +98,11 @@ The following methods can be used to dynamically change the lines, and are self-
 
 `int hologram.getLinesLength()`
 * Returns the amount of lines in a hologram.
+
+***
+
+###(Optional) Video tutorial
+If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays:
+<https://www.youtube.com/watch?v=x5jH-8yNRQY>
+
+***
