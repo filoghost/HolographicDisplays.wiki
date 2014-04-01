@@ -4,9 +4,10 @@ This tutorial explains how to use the HolographicDisplays API to dynamically cre
 ## 1. Check if the plugin is enabled
 First of all, to use the API, you have to check if the plugin is enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
 
-1. @Override
-1. public void onEnable() {
 
-1. }
+    @Override
+    public void onEnable() {
+    
+    }
 
 //TODO continue the tutorial
