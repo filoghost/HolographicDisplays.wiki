@@ -1,4 +1,5 @@
-Bukkit page: [http://dev.bukkit.org/bukkit-plugins/holographic-displays]\\
+Bukkit page: [http://dev.bukkit.org/bukkit-plugins/holographic-displays]
+
 API classes: [https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api]
 
 ## API Tutorial
