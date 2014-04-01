@@ -4,17 +4,8 @@ API classes: [https://github.com/filoghost/HolographicDisplays/tree/master/Holog
 
 ## API Tutorial
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
- 
- 
 
-
-
-
-
-
-
-
- 
+****
 ###1) Use the latest version
 When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions.
  
