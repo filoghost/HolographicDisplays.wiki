@@ -69,8 +69,8 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocati
 * `lines` - An array of lines. Can be null.
 * Returns the new `Hologram` created.
 
-`List<Hologram> HolographicDisplaysAPI.getHolograms(Plugin plugin)`
-* Returns a list of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and adding / removing elements will have no effect.
+`Hologram[] HolographicDisplaysAPI.getHolograms(Plugin plugin)`
+* Returns an array of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and changing this array will have no effect.
 
 
 ####Methods of the class `Hologram` (you can get a `Hologram` with the static API methods)
@@ -82,7 +82,7 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocati
 * Hides a hologram, but doesn't delete it.
 
 `hologram.delete()`
-* Deletes a hologram permanently, and hides it. In the future using again update() will have no effect or will throw an exception. After calling this method, you should remove all the references to the hologram.
+* Deletes a hologram permanently, and hides it. Using again update() will throw an exception. After calling this method, you should remove all the references to the hologram.
 
 The following methods can be used to dynamically change the lines, and are self-explanatory:
 * `hologram.addLine(String text)`
@@ -93,11 +93,11 @@ The following methods can be used to dynamically change the lines, and are self-
 
 **Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
 
-`List<String> hologram.getLines()`
-* Returns a copy of the lines of a hologram.
+`String[] hologram.getLines()`
+* Returns a copy of the lines of the hologram.
 
 `int hologram.getLinesLength()`
-* Returns the amount of lines in a hologram.
+* Returns the amount of lines in the hologram.
 
 ***
 
