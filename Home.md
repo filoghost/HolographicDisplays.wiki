@@ -109,15 +109,15 @@ Methods relative to the position:
 * Changes a location of a hologram. You need to call update() after this method. Please do not use it to create moving holograms, a hologram.teleport(...) method will be added.
 
 Use these methods to get the position and the world of the hologram:
-`double hologram.getX()`
-`double hologram.getY()`
-`double hologram.getZ()`
-`World hologram.getWorld()`
+* `double hologram.getX()`
+* `double hologram.getY()`
+* `double hologram.getZ()`
+* `World hologram.getWorld()`
 
 ***
 
 ##(Optional) Video tutorial
-If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays:
+If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays, or send me a PM on Bukkit:
 [![ScreenShot](http://img.youtube.com/vi/x5jH-8yNRQY/0.jpg)](https://www.youtube.com/watch?v=x5jH-8yNRQY)
 [![ScreenShot](http://img.youtube.com/vi/5naNP4sZaAk/0.jpg)](https://www.youtube.com/watch?v=5naNP4sZaAk)
 
