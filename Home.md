@@ -2,7 +2,8 @@
 
 **API classes**: [https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api]
 
-**If you're going to make a Bukkit plugin using this API, send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will add it to the description.**
+If you're going to make a Bukkit plugin using this API send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will add it to the description.
+If you need help with this API, send me a PM.
 
 # API Tutorial
 This tutorial explains how to use the HolographicDisplays API to dynamically create Holograms, as you would do with normal entities. You don't have to use any NMS code.
@@ -14,7 +15,7 @@ When using the API, compile your plugin with the latest version, and tell your u
 ***
  
 ##2) Check if HolographicDisplays is enabled
-To use the API, you have to check if the plugin is enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
+To use the API, you have to check if the plugin is installed and enabled. You can use the following code in your onEnable() to check that the plugin is installed and is **enabled**.
 
 
 
@@ -31,7 +32,7 @@ _If you use `depend` in place of `softdepend` your users will see an exception a
 public void onEnable() {
 	
 	if (!Bukkit.getPluginManager().isPluginEnabled("HolographicDisplays")) {
-		getLogger().severe("*** Could not find HolographicDisplays! ***");
+		getLogger().severe("*** HolographicDisplays is not installed or not enabled. ***");
 		getLogger().severe("*** This plugin will be disabled. ***");
 		this.setEnabled(false);
 		return;
@@ -86,7 +87,7 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocati
 `hologram.delete()`
 * Deletes a hologram permanently, and hides it. Using again update() will throw an exception. After calling this method, you should remove all the references to the hologram.
 
-The following methods can be used to dynamically change the lines, and are self-explanatory:
+The following methods can be used to dynamically change the lines. You can use the placeholders provided by the plugin, like the rainbow color (`&u`). They are self-explanatory:
 * `hologram.addLine(String text)`
 * `hologram.removeLine(int index)`
 * `hologram.setLine(int index, String text)`
@@ -100,6 +101,18 @@ The following methods can be used to dynamically change the lines, and are self-
 
 `int hologram.getLinesLength()`
 * Returns the amount of lines in the hologram.
+
+
+Methods relative to the position:
+
+`hologram.setLocation(Location loc)`
+* Changes a location of a hologram. You need to call update() after this method. Please do not use it to create moving holograms, a hologram.teleport(...) method will be added.
+
+Use these methods to get the position and the world of the hologram:
+`double hologram.getX()`
+`double hologram.getY()`
+`double hologram.getZ()`
+`World hologram.getWorld()`
 
 ***
 
