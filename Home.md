@@ -57,11 +57,11 @@ public void onEnable() {
 ***
 
 ##3) Start using the API
-The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the location of a player.
+The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the eye location of a player.
 Example:
 ```java
 // Suppose that "player" is a Player object obtained before.
-Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getLocation(), "This is a test hologram.");
+Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getEyeLocation(), "This is a test hologram.");
 ```
 
 ####Static API methods
