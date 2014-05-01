@@ -76,6 +76,7 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getEyeLoc
 * Returns an array of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and changing this array will have no effect.
 
 `Hologram createIndividualHologram(Plugin plugin, Location source, List<Player> whoCanSee, String... lines)`
+
 `Hologram createIndividualHologram(Plugin plugin, Location source, Player whoCanSee, String... lines)`
 * Just like createHologram(...) but only some players will see it. **IMPORTANT: requires the plugin [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/)**.
 
