@@ -10,7 +10,7 @@ This tutorial explains how to use the HolographicDisplays API to dynamically cre
 
 
 ##1) Use the latest version
-When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions.
+When using the API, compile your plugin with the latest version, and tell your users to use the **latest version** of HolographicDisplays, because there is no API in some older versions. Some features have also been added during the development, so pay attention to the version you use while coding.
  
 ***
  
@@ -75,6 +75,9 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getEyeLoc
 `Hologram[] HolographicDisplaysAPI.getHolograms(Plugin plugin)`
 * Returns an array of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and changing this array will have no effect.
 
+`Hologram createIndividualHologram(Plugin plugin, Location source, List<Player> whoCanSee, String... lines)`
+`Hologram createIndividualHologram(Plugin plugin, Location source, Player whoCanSee, String... lines)`
+* Just like createHologram(...) but only some players will see it. **IMPORTANT: requires the plugin [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/)**.
 
 ####Methods of the class `Hologram` (you can get a `Hologram` with the static API methods)
 `boolean hologram.update()`
@@ -87,11 +90,14 @@ Hologram hologram = HolographicDisplaysAPI.createHologram(this, player.getEyeLoc
 `hologram.delete()`
 * Deletes a hologram permanently, and hides it. Using again update() will throw an exception. After calling this method, you should remove all the references to the hologram.
 
-The following methods can be used to dynamically change the lines. You can use the placeholders provided by the plugin, like the rainbow color (`&u`). They are self-explanatory:
+`boolean hologram.isDeleted()`
+* Returns true if the hologram was deleted.
+
+The following methods can be used to dynamically change the lines. You can use the placeholders provided by the plugin, like the rainbow color (`&u`). Indexes start from 0. List:
 * `hologram.addLine(String text)`
 * `hologram.removeLine(int index)`
 * `hologram.setLine(int index, String text)`
-* `hologram.insertLine(int index, String text);`
+* `hologram.insertLine(int beforeIndex, String text);`
 * `hologram.clearLines();`
 
 **Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
