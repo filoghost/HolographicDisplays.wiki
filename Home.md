@@ -2,6 +2,8 @@
 
 **API classes**: [link](https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api)
 
+** Discussion page (Bukkit Forums)**: [link](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
+
 If you're going to make a Bukkit plugin using this API send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will add it to the description.
 If you need help with this API, send me a PM.
 
