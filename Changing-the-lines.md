@@ -1,6 +1,6 @@
 _"hologram" is a Hologram object we've already created._
 
-**Always call update() after changing the lines**. List of methods (you can guess what they do):
+**Always call `hologram.update()` after changing the lines**. List of methods (you can guess what they do):
 ``` java
 hologram.addLine(String text)
 ```
