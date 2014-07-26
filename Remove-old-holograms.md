@@ -1,9 +1,13 @@
 [Holograms](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/Hologram.java) and [Floating Items](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/FloatingItem.java) have a method `getCreationTimestamp()` that returns the timestamp in milliseconds, obtained with the system method [System.currentTimeMillis()](http://docs.oracle.com/javase/7/docs/api/java/lang/System.html#currentTimeMillis()) when the object was created.
 
-You can easily calculate the difference from the current date in milliseconds, and delete a hologram (it's just an example) if it was created more than 10 minutes ago:
+You can easily calculate the difference from the current date in milliseconds, by using `System.currentTimeMillis() - hologram.getCreationTimestamp()`.
+
+ 
+
+Example: you want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
 ```java
 public void deleteIfOld(Hologram hologram) {
-	long diff = System.currentTimeMillis() - hologram.getCreationTimestamp();
+	long diff = ;
 
 	// Ten minutes in milliseconds
 	long tenMinutes = 1000 * 60 * 10;
@@ -24,5 +28,5 @@ new BukkitRunnable() {
 		}
 	}
 			
-}.runTaskTimer(plugin, 60 * 20, 60 * 20); // Runs every 60 * 20 ticks = 1 minute
+}.runTaskTimer(plugin, 60 * 20, 60 * 20); // Runs every 1 minute = 60 seconds = 60 * 20 ticks
 ```
