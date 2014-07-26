@@ -1,5 +1,7 @@
 This basic tutorial will explain you how to check that HolographicDisplays is enabled (if stricly required) and how to create your first hologram.
 
+ 
+
 ## 1) Always use the latest version
 First of all, use the latest version of HolographicDisplays while coding and ask your plugin's users to do the same. The API is constantly being expanded, and some methods could be missing in previous versions.
 
@@ -10,6 +12,9 @@ Add a soft-dependency to your plugin.yml:
 ```
 softdepend: [HolographicDisplays]
 ```
+
+ 
+
 If you use `depend` in place of `softdepend` your users will see an error on the console when the server starts if HolographicDisplays is not enabled, and your `onEnable()` will not be called. I personally prefer to use `softdepend` because you can customize the error message.
 
 **If HolographicDisplays is strictly required**, you can use the following code:
@@ -39,6 +44,8 @@ public void onEnable() {
 	// Rest of the code
 }
 ```
+
+ 
 
 ## 3) Start using the API
 The API is a class called HolographicDisplaysAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
