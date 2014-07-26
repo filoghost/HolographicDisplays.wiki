@@ -10,8 +10,7 @@ To use the API, you have to check if the plugin is installed and enabled. You ca
 ```
 softdepend: [HolographicDisplays]
 ```
-_If you use `depend` in place of `softdepend` your users will see an exception at server startup if HolographicDisplays is not enabled, and your `onEnable()` will not be called._
-
+If you use `depend` in place of `softdepend` your users will see an error on the console when the server starts if HolographicDisplays is not enabled, and your `onEnable()` will not be called. I personally prefer to use `softdepend` because you can customize the error message.
 
 **If HolographicDisplays is strictly required**, you can use the following code:
 ```java
@@ -36,15 +35,15 @@ private boolean useHolographicDisplays;
 @Override
 public void onEnable() {
 	useHolographicDisplays = Bukkit.getPluginManager().isPluginEnabled("HolographicDisplays");
-	
+
 	// Rest of the code
 }
 ```
 
 ***
 
-##3) Start using the API
-The API is a static class, called HolographicDisplaysAPI. Through the static method `createHologram(...)` you can create a hologram with some default lines. The method returns the hologram just created at the eye location of a player.
+## 3) Start using the API
+The API is a class called HolographicDisplaysAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
 Example:
 ```java
 // Suppose that "player" is a Player object obtained before.
