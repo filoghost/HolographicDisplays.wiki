@@ -20,16 +20,16 @@ floatingItem.setPickupHandler(new PickupHandler() {
 	@Override
 	public void onPickup(FloatingItem floatingItem, Player player) {
 					
-		// Play a sound.
+		// Play a sound
 		player.playSound(player.getLocation(), Sound.LEVEL_UP, 1F, 2F);
 					
-		// Play an effect.
+		// Play an effect
 		player.playEffect(floatingItem.getLocation(), Effect.MOBSPAWNER_FLAMES, null);
 					
-		// 1 minute of fire resistance.
+		// 1 minute of fire resistance
 		player.addPotionEffect(new PotionEffect(PotionEffectType.FIRE_RESISTANCE, 60 * 20, 1));
 					
-		// Delete the hologram and the floating item.
+		// Delete the hologram and the floating item
 		floatingItem.delete();
 		hologram.delete();
 					
