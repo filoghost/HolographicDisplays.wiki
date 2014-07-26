@@ -67,7 +67,7 @@ If you want to add more lines when creating the hologram, add them at the end of
 ```java
 HolographicDisplaysAPI.createHologram(plugin, player.getEyeLocation(), "Test hologram", "Line 2", "Line 3", "Line 4");
 ```
-####Static API methods
+### Static API methods
 
 `Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
 * `owner` - Replace this with your plugin's instance.
@@ -77,15 +77,5 @@ HolographicDisplaysAPI.createHologram(plugin, player.getEyeLocation(), "Test hol
 
 `Hologram[] HolographicDisplaysAPI.getHolograms(Plugin plugin)`
 * Returns an array of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and changing this array will have no effect.
-
-```java
-// A list of players...
-Hologram createIndividualHologram(Plugin plugin, Location source, List<Player> whoCanSee, String... lines)
-// or a single player.
-Hologram createIndividualHologram(Plugin plugin, Location source, Player whoCanSee, String... lines)
-```
-* Just like createHologram(...) but only some players will see it. **IMPORTANT: requires the plugin [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/)**.
-
-## 4) Use of the Hologram class
 
 Check out the [Hologram](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/Hologram.java) class for a complete list of methods.
