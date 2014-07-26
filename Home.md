@@ -11,9 +11,9 @@ If you need help with this API, send me a PM.
 
 ## Tutorials
 * [[Basic tutorial]] (Read this first)
-* [[Floating items]]
 * [[Edit the lines]]
 * [[Move holograms]]
+* [[Floating items]]
 * [[Power Ups]] (for minigames)
 * [[Remove old holograms]]
 
