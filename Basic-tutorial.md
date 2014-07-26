@@ -40,8 +40,6 @@ public void onEnable() {
 }
 ```
 
-***
-
 ## 3) Start using the API
 The API is a class called HolographicDisplaysAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
 Example:
