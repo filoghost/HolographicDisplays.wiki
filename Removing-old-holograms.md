@@ -10,7 +10,7 @@ public void deleteIfOld(Hologram hologram) {
 	long diff = ;
 
 	// Ten minutes in milliseconds
-	long tenMinutes = 1000 * 60 * 10;
+	long tenMinutes = 10 * 60 * 1000;
 
 	if (diff > tenMinutes) {
 		hologram.delete();
