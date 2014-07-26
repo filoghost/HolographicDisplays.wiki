@@ -1,6 +1,6 @@
 _"hologram" is a Hologram object we've already created._
 
-The following methods can be used to dynamically change the lines. **Always call update() after the edit**.
+**Always call update() after changing the lines**. List of methods (you can guess what they do):
 ``` java
 hologram.addLine(String text)
 ```
