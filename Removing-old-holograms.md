@@ -31,5 +31,5 @@ new BukkitRunnable() {
 		}
 	}
 			
-}.runTaskTimer(plugin, 60 * 20, 60 * 20); // Runs every 1 minute = 60 seconds = 60 * 20 ticks
+}.runTaskTimer(plugin, 60 * 20L, 60 * 20L); // Runs every 1 minute = 60 seconds = 60 * 20 ticks
 ```
