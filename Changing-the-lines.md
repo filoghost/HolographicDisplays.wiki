@@ -15,12 +15,13 @@ The following methods can be used to dynamically change the lines. **Always call
 
  
 
-> `String[] hologram.getLines()`
+> String[] hologram.getLines()
 
 * Returns a copy of the lines of the hologram. Editing this array will have no effect on the lines of the hologram.
 
  
 
-> `int hologram.getLinesLength()`
-
-* Returns the amount of lines in the hologram.
+```java
+int hologram.getLinesLength()
+```
+Returns the amount of lines in the hologram.
