@@ -14,7 +14,7 @@ If you need help with this API, send me a PM.
 * [[Edit the lines]]
 * [[Teleportation]]
 * [[Power Ups]] (for minigames)
-* [[Removing old holograms]]
+* [[Remove old holograms]]
 
 ## Video tutorials
 If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays, or send me a PM on Bukkit:
