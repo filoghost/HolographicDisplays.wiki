@@ -86,43 +86,6 @@ Hologram createIndividualHologram(Plugin plugin, Location source, Player whoCanS
 ```
 * Just like createHologram(...) but only some players will see it. **IMPORTANT: requires the plugin [ProtocolLib](http://dev.bukkit.org/bukkit-plugins/protocollib/)**.
 
-####Methods of the class `Hologram` (you can get a `Hologram` with the static API methods)
-`boolean hologram.update()`
-* Returns false if the entities fail to spawn.
-* Should be used after you modify some lines to update the hologram.
+## 4) Use of the Hologram class
 
-`hologram.hide()`
-* Hides a hologram, but doesn't delete it.
-
-`hologram.delete()`
-* Deletes a hologram permanently, and hides it. Using again update() will throw an exception. After calling this method, you should remove all the references to the hologram.
-
-`boolean hologram.isDeleted()`
-* Returns true if the hologram was deleted.
-
-The following methods can be used to dynamically change the lines. You can't use the placeholders provided by the plugin. Indexes start from 0. List:
-* `hologram.addLine(String text)`
-* `hologram.removeLine(int index)`
-* `hologram.setLine(int index, String text)`
-* `hologram.insertLine(int beforeIndex, String text);`
-* `hologram.clearLines();`
-
-**Note:** if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
-
-`String[] hologram.getLines()`
-* Returns a copy of the lines of the hologram.
-
-`int hologram.getLinesLength()`
-* Returns the amount of lines in the hologram.
-
-
-Methods relative to the position:
-
-`hologram.setLocation(Location loc)`
-* Changes a location of a hologram. You need to call update() after this method. Please do not use it to create moving holograms, a hologram.teleport(...) method will be added.
-
-Use these methods to get the position and the world of the hologram:
-* `double hologram.getX()`
-* `double hologram.getY()`
-* `double hologram.getZ()`
-* `World hologram.getWorld()`
+Check out the [Hologram](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/Hologram.java) class for a complete list of methods.
