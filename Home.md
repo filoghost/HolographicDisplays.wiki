@@ -9,14 +9,14 @@ Welcome to the Holographic Displays wiki. Here you can find a useful list of tut
 If you're going to make a Bukkit plugin using this API please send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will your plugin to the list of plugins using Holographic Displays.
 If you need help with this API, send me a PM.
 
-# Tutorials
+## Tutorials
 * [[Basic tutorial]] (Read this first)
 * [[Edit the lines]]
 * [[Teleportation]]
 * [[Power Ups]] (for minigames)
 * [[Removing old holograms]]
 
-# Video tutorials
+## Video tutorials
 If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays, or send me a PM on Bukkit:
 
 [![ScreenShot](http://img.youtube.com/vi/x5jH-8yNRQY/hqdefault.jpg)](https://www.youtube.com/watch?v=x5jH-8yNRQY)
