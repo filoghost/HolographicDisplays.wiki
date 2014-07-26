@@ -16,7 +16,7 @@ If you use `depend` in place of `softdepend` your users will see an error on the
 ```java
 @Override
 public void onEnable() {
-	
+
 	if (!Bukkit.getPluginManager().isPluginEnabled("HolographicDisplays")) {
 		getLogger().severe("*** HolographicDisplays is not installed or not enabled. ***");
 		getLogger().severe("*** This plugin will be disabled. ***");
