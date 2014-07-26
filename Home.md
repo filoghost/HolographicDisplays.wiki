@@ -11,7 +11,6 @@ If you need help with this API, send me a PM.
 
 # Tutorials
 * [[Basic tutorial]]
-
 (How to check if HolographicDisplays is enabled & how to create your first hologram)
 
 # API Tutorial
