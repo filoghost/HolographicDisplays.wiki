@@ -1,0 +1,1 @@
+Holograms and floating items have a method [`getCreationTimestamp()`](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/FloatingItem.java#L99-L102) that returns the timestamp in milliseconds.
