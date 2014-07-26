@@ -16,7 +16,7 @@ If you need help with this API, send me a PM.
 * [[Power Ups]] (for minigames)
 * [[Removing old holograms]]
 
-##(Optional) Video tutorial
+# Video tutorials
 If you still have questions or you need some help, watch this video to learn how to create a plugin with HolographicDisplays, or send me a PM on Bukkit:
 
 [![ScreenShot](http://img.youtube.com/vi/x5jH-8yNRQY/0.jpg)](https://www.youtube.com/watch?v=x5jH-8yNRQY)
