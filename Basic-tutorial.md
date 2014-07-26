@@ -15,9 +15,9 @@ Add a soft-dependency to your plugin.yml:
 softdepend: [HolographicDisplays]
 ```
 
- 
-
 If you use `depend` in place of `softdepend` your users will see an error on the console when the server starts if HolographicDisplays is not enabled, and your `onEnable()` will not be called. I personally prefer to use `softdepend` because you can customize the error message.
+
+ 
 
 **If HolographicDisplays is strictly required**, you can use the following code:
 ```java
@@ -34,6 +34,8 @@ public void onEnable() {
 	// Rest of the code
 }
 ```
+
+ 
 
 If it's not strictly required, you can just check if the plugin is enabled, and use a field in your plugin to see if you should make calls to the API:
 ```java
