@@ -1,6 +1,8 @@
-**Bukkit page**: [link](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
+Welcome to the Holographic Displays wiki. Here you can find a useful list of tutorial on this plugin's API.
 
-**API classes**: [link](https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api)
+## Useful links
+[Bukkit Page](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
+[API classes](https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api)
 
 **Discussion page (Bukkit Forums)**: [link](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
 
