@@ -12,7 +12,7 @@ If you need help with this API, send me a PM.
 ## Tutorials
 * [[Basic tutorial]] (Read this first)
 * [[Edit the lines]]
-* [[Teleportation]]
+* [[Move holograms]]
 * [[Power Ups]] (for minigames)
 * [[Remove old holograms]]
 
