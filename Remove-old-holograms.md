@@ -4,7 +4,7 @@ You can easily calculate the difference from the current date in milliseconds, b
 
  
 
-Example: you want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
+**Example**: you want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
 ```java
 public void deleteIfOld(Hologram hologram) {
 	long diff = ;
@@ -18,11 +18,14 @@ public void deleteIfOld(Hologram hologram) {
 }
 ```
 
-You may want to use this method in a repeating task, that examines all the holograms created by your plugin:
+ 
+
+Now use this method in a repeating task, that examines all the holograms created by your plugin:
 ```java
 new BukkitRunnable() {
 	@Override
-	public void run() {	
+	public void run() {
+		// Find the holograms created by your plugin
 		for (Hologram hologram : HolographicDisplaysAPI.getHolograms(plugin)) {
 			deleteIfOld(hologram);
 		}
