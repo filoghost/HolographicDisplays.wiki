@@ -1,6 +1,6 @@
 This basic tutorial will explain you how to check that HolographicDisplays is enabled (if stricly required) and how to create your first hologram.
 
-### 1) Always use the latest version
+### 1) Always use the latest version<a name="index"></a>
 First of all, use the latest version of HolographicDisplays while coding and ask your plugin's users to do the same. The API is constantly being expanded, and some methods could be missing in previous versions.
 
 ### 2) Check if HolographicDisplays is enabled
