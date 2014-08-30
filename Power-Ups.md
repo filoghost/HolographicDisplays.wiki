@@ -1,4 +1,5 @@
-![](http://i.imgur.com/Z3qiGo2.png)
+![](http://i.imgur.com/8bWFG9q.jpg)
+
 _Feature available from 1.8.5+_
 
 Also check [this example plugin](https://github.com/filoghost/HolographicDisplays/blob/master/Example_PowerUps/src/com/gmail/filoghost/test/PowerUps.java) to learn how to create power ups.
