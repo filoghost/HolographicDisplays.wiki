@@ -6,17 +6,19 @@ A power up is very simple, is made of a floating item (the icon) and a hologram.
 
 **Example**: a power up (Blaze Powder) that gives fire resistance when is collected.
 ``` java
-String text = ChatColor.GOLD  + "" + ChatColor.BOLD + "Fire Resistance";
 Location where = ... // Suppose you have a random location in your minigame
 
-ItemStack powder = new ItemStack(Material.BLAZE_POWDER);
-FloatingItem floatingItem = HolographicDisplaysAPI.createFloatingItem(this, where.add(0.0, 0.2, 0.0), powder);
-final Hologram hologram = HolographicDisplaysAPI.createHologram(this, where.add(0.0, 0.6, 0.0), text);
+String text = ChatColor.GOLD  + "" + ChatColor.BOLD + "Fire Resistance";
+ItemStack icon = new ItemStack(Material.BLAZE_POWDER);
 
-floatingItem.setPickupHandler(new PickupHandler() {	
+final Hologram hologram = HologramsAPI.createHologram(this, where.add(0.0, 0.6, 0.0));
+hologram.appendTextLine(text);
+ItemLine itemLine = hologram.appendItemLine(icon);
+
+itemLine.setPickupHandler(new PickupHandler() {	
 
 	@Override
-	public void onPickup(FloatingItem floatingItem, Player player) {
+	public void onPickup(Player player) {
 					
 		// Play a sound
 		player.playSound(player.getLocation(), Sound.LEVEL_UP, 1F, 2F);
@@ -27,8 +29,7 @@ floatingItem.setPickupHandler(new PickupHandler() {
 		// 1 minute of fire resistance
 		player.addPotionEffect(new PotionEffect(PotionEffectType.FIRE_RESISTANCE, 60 * 20, 0));
 					
-		// Delete the hologram and the floating item
-		floatingItem.delete();
+		// Delete the hologram
 		hologram.delete();
 					
 	}
