@@ -3,7 +3,6 @@ Welcome to the Holographic Displays wiki. Here you can find a useful list of tut
 ## Useful links
 * [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
 * [API docs](http://filoghost.me/HolographicDisplays/)
-* [API classes](https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api) (read tutorials first)
 * [Thread on the Bukkit Forums](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
 
 
