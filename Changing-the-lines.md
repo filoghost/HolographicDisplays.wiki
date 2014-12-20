@@ -18,10 +18,8 @@ hologram.clearLines();
 ```
 
 **Notes:**
-* Remember to call `hologram.update()` after changing the lines.
 * Indexes start from 0, as in normal arrays.
 * if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
-* "null" is a valid argument, but it's turned into an empty string ("").
 
  
 
@@ -34,6 +32,6 @@ String[] lines = hologram.getLines()
  
 
 ``` java
-int amount = hologram.getLinesLength()
+int amount = hologram.size()
 ```
 Returns the amount of lines in the hologram.
