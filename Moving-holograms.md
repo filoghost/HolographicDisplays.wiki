@@ -1,7 +1,7 @@
 Moving holograms it's really simple. Just use the `teleport(Location loc)` method.
-
  
-
+ 
+ 
 **Example**: a hologram that follows a player above his head for 5 seconds.
 
 ```java
