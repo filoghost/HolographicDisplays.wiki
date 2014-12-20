@@ -1,4 +1,4 @@
-[Holograms](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/Hologram.java) and [Floating Items](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/FloatingItem.java) have a method `getCreationTimestamp()` that returns the timestamp in milliseconds, obtained with the system method [System.currentTimeMillis()](http://docs.oracle.com/javase/7/docs/api/java/lang/System.html#currentTimeMillis()) when the object was created.
+Holograms have a method `getCreationTimestamp()` that returns the timestamp in milliseconds, obtained with the system method [System.currentTimeMillis()](http://docs.oracle.com/javase/7/docs/api/java/lang/System.html#currentTimeMillis()) when the object was created.
 
 You can easily calculate the difference from the current date in milliseconds, by using `System.currentTimeMillis() - hologram.getCreationTimestamp()`.
 
@@ -26,7 +26,7 @@ new BukkitRunnable() {
 	@Override
 	public void run() {
 		// Find the holograms created by your plugin
-		for (Hologram hologram : HolographicDisplaysAPI.getHolograms(plugin)) {
+		for (Hologram hologram : HologramsAPI.getHolograms(plugin)) {
 			deleteIfOld(hologram);
 		}
 	}
