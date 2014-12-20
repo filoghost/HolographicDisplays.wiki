@@ -52,34 +52,22 @@ public void onEnable() {
  
 
 ## 3) Start using the API
-The API is a class called HolographicDisplaysAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
+The API is a class called HologramsAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
 Example:
 ```java
 Plugin plugin = ... // Your plugin's instance
 Location where = ... // A Location object
-Hologram hologram = HolographicDisplaysAPI.createHologram(plugin, where, "Test hologram");
+Hologram hologram = HologramsAPI.createHologram(plugin, where);
+hologram.appendTextLine("A hologram line");
 ```
 
-Done! With just one line of code you created a hologram.
-
- 
-
-If you want to add more lines when creating the hologram, add them at the end of the method as much as you want:
-```java
-HolographicDisplaysAPI.createHologram(plugin, player.getEyeLocation(), "Test hologram", "Line 2", "Line 3", "Line 4");
-```
+Done! With just two lines of code you created a hologram.
 
  
 
 ### Static API methods
 
-`Hologram HolographicDisplaysAPI.createHologram(Plugin owner, Location location, String... lines)`
-* `owner` - Replace this with your plugin's instance.
-* `location` - The location where the first line of the hologram will spawn.
-* `lines` - An array of lines. Can be null.
-* Returns the new `Hologram` created.
+Javadocs: //TODO
+Source: [click here](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api/HologramsAPI.java)
 
-`Hologram[] HolographicDisplaysAPI.getHolograms(Plugin plugin)`
-* Returns an array of `Hologram` owned by a given plugin. Please note that this is a copy of the list, and changing this array will have no effect.
-
-Check out the [Hologram](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/Hologram.java) class for a complete list of methods.
+Check out the [Hologram](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api/Hologram.java) class for a list of applicable methods.
