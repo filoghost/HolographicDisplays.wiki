@@ -4,7 +4,9 @@ Also check [this example plugin](https://github.com/filoghost/HolographicDisplay
 
 A power up is very simple, is made of a floating item (the icon) and a hologram. You can assign a [PickupHandler](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/PickupHandler.java) to the floating item, that is triggered when a player is near. If you want, you can create a class that holds both the hologram and the floating item.
 
-**Example**: a power up (Blaze Powder) that gives fire resistance when is collected.
+####Example####
+A power up (Blaze Powder) that gives fire resistance when is collected.
+
 ``` java
 Location where = ... // Suppose you have a random location in your minigame
 
