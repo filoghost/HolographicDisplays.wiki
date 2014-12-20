@@ -1,7 +1,7 @@
 Moving holograms it's really simple. Just use the `teleport(Location loc)` method.
 
- 
-**Example**: a hologram that follows a player above his head for 5 seconds.
+> **Example**: a hologram that follows a player above his head for 5 seconds.
+
 ```java
 // Suppose that we have already a Player object called "player"
 final Hologram hologram = HologramsAPI.createHologram(plugin, player.getLocation().add(0.0, 2.0, 0.0));
