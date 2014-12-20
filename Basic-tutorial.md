@@ -65,10 +65,6 @@ Done! With just two lines of code you created a hologram.
 
  
 
-### Static API methods
+### Full API documentation
 
-Javadocs: //TODO
-
-Source: [click here](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api/HologramsAPI.java)
-
-Check out the [Hologram](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api/Hologram.java) class for a list of applicable methods.
+The full API documentation is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
