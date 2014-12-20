@@ -63,8 +63,5 @@ hologram.appendTextLine("A hologram line");
 
 Done! With just two lines of code you created a hologram.
 
- 
-
-### Full API documentation
-
+## 4) Full API documentation
 The full API documentation is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
