@@ -1,6 +1,7 @@
 You can create floating items in the same way you create text lines, by using the method ```appendItemLine(...)```.
  
-> **Example**: a floating melon block created above a player's head, 5 seconds later the melon block turns into a melon slice.
+###Example###
+A floating melon block created above a player's head, 5 seconds later the melon block turns into a melon slice.
 
 ```java
 Location loc = player.getLocation().add(0.0, 2.0, 0.0);
