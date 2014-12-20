@@ -2,9 +2,8 @@ Holograms have a method `getCreationTimestamp()` that returns the timestamp in m
 
 You can easily calculate the difference from the current date in milliseconds, by using `System.currentTimeMillis() - hologram.getCreationTimestamp()`.
 
- 
-
-**Example**: you want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
+####Example####
+You want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
 ```java
 public void deleteIfOld(Hologram hologram) {
 	long diff = System.currentTimeMillis() - hologram.getCreationTimestamp();
