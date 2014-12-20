@@ -1,7 +1,5 @@
 ![](http://i.imgur.com/tDR0TcA.jpg)
 
-_Feature available from 1.8.5+_
-
 Also check [this example plugin](https://github.com/filoghost/HolographicDisplays/blob/master/Example_PowerUps/src/com/gmail/filoghost/test/PowerUps.java) to learn how to create power ups.
 
 A power up is very simple, is made of a floating item (the icon) and a hologram. You can assign a [PickupHandler](https://github.com/filoghost/HolographicDisplays/blob/master/HolographicDisplays/src/com/gmail/filoghost/holograms/api/PickupHandler.java) to the floating item, that is triggered when a player is near. If you want, you can create a class that holds both the hologram and the floating item.
