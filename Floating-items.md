@@ -1,4 +1,4 @@
-You can create floating/holographic items in the same way you create text holograms, passing an ItemStack instead of Strings.
+You can create floating items in the same way you create text lines, by using the method ```appendItemLine(...)```.
 
  
 
