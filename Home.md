@@ -4,7 +4,6 @@ Welcome to the Holographic Displays wiki. Here you can find a useful list of tut
 * [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
 * [API only download](https://www.dropbox.com/s/du97h0cvvpakxfx/HolographicDisplaysAPI.jar?dl=1) (it's like using Bukkit instead of CraftBukkit)
 * [API javadocs](http://filoghost.me/HolographicDisplays/)
-* [API source files](https://github.com/filoghost/HolographicDisplays/tree/master/HolographicDisplays/API/com/gmail/filoghost/holographicdisplays/api) (javadocs are preferred)
 * [Thread on the Bukkit Forums](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
 
 
