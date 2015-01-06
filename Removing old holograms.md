@@ -6,8 +6,11 @@ You can easily calculate the difference from the current date in milliseconds, b
 You want to remove holograms created (by your plugin) more than 10 minutes ago. We create a method to delete old holograms:
 ```java
 public void deleteIfOld(Hologram hologram) {
+
 	long tenMinutesMillis = 10 * 60 * 1000; // Ten minutes in milliseconds
-	if (System.currentTimeMillis() - hologram.getCreationTimestamp() > tenMinutesMillis) {
+	long creationElapsedMillis = System.currentTimeMillis() - hologram.getCreationTimestamp();
+
+	if (creationElapsedMillis > tenMinutesMillis) {
 		hologram.delete();
 	}
 }
