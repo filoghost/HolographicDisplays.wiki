@@ -37,5 +37,5 @@ The second line clears all the player specific settings.
 
 To face this glitch that affects 1.8, you should for example:
 * Use showTo(player) before setVisibleByDefault(false)
-* Not use hideTo(player) and showTo(player) in the same moment (in the same tick at at least)
+* **NOT** use hideTo(player) and showTo(player) in the same moment (in the same ticks)
 * In general, do not do things that hide and then show a hologram in the same moment.
