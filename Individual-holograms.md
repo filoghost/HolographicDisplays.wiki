@@ -1,3 +1,35 @@
 This tutorial will teach you how to make individual holograms, and show/hide them to players dynamically.
 
-First of all you need (Protocol Lib)[http://dev.bukkit.org/bukkit-plugins/protocollib] for this feature to work.
+## Warning
+* [Protocol Lib](http://dev.bukkit.org/bukkit-plugins/protocollib/) is strictly required for individual holograms to work.
+* Showing a hologram to a player immediately after it has been hidden causes a **glitch**: the player will not be able to see the hologram. This only happens in 1.8. using showTo(player) before setVisibleByDefault(false) is preferable to avoid that glitch.
+
+
+
+The primary tool is the [VisibilityManager](http://filoghost.me/HolographicDisplays/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html) of a hologram. You can retrieve it with this code:
+
+```java
+// Suppose to have a player obtained before
+Hologram hologram = HologramsAPI.createHologram(player.getLocation());
+VisibilityManager visiblityManager = hologram.getVisibilityManager();
+```
+
+With the VisibilityManager you can choose if all the players should see or not a hologram by default, and also set rules for individual players. By default a hologram will be visible by default to everyone. To hide a hologram to everyone except a player:
+```java
+visibilityManager.setVisibleByDefault(false);
+visibilityManager.showTo(player);
+```
+
+Note that setting the default visibility doesn't clear all the player specific settings, this code would be valid too:
+```java
+visibilityManager.showTo(player);
+visibilityManager.setVisibleByDefault(false);
+```
+
+Now, let's turn everything to the default:
+```java
+visibilityManager.setVisibleByDefault(true);
+visibilityManager.resetVisibilityAll();
+```
+
+The second line clears all the player specific settings.
