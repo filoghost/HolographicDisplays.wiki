@@ -21,6 +21,7 @@ visibilityManager.showTo(player);
 
 Note that setting the default visibility doesn't clear all the player specific settings, this code would be valid too:
 ```java
+// Show the hologram to a player only
 visibilityManager.showTo(player);
 visibilityManager.setVisibleByDefault(false);
 ```
