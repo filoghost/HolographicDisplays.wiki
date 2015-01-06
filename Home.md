@@ -17,6 +17,7 @@ If you need help with this API, send me a PM.
 * [[Removing old holograms]]
 * [[Floating items]]
 * [[Power Ups]] (for minigames)
+* [[Individual holograms]]
 
 ## Video tutorials
 There are no video tutorials for v2 yet.
