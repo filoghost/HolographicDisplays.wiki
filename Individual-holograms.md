@@ -29,9 +29,8 @@ Now, let's bring everything back to the default values:
 ```java
 visibilityManager.setVisibleByDefault(true);
 visibilityManager.resetVisibilityAll();
+// The second line clears all the player specific settings
 ```
-
-The second line clears all the player specific settings.
 
 ### How to avoid the hidden holograms glitch
 
