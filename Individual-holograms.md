@@ -3,7 +3,6 @@ This tutorial will teach you how to make individual holograms, and show/hide the
 ## Warning
 * [**Protocol Lib**](http://dev.bukkit.org/bukkit-plugins/protocollib/) is strictly **required** for individual holograms to work.
 * **Glitch**: showing a hologram to a player immediately after it has been hidden causes the player not see the hologram. This only happens in 1.8. [(How to avoid the glitch)](https://github.com/filoghost/HolographicDisplays/wiki/Individual-holograms#how-to-avoid-the-hidden-holograms-glitch)
-Using showTo(player) before setVisibleByDefault(false) is preferable to avoid that glitch, and you should avoid hideTo(player) and showTo(player).
 
 
 ***
@@ -42,3 +41,8 @@ The second line clears all the player specific settings.
 
 
 ## How to avoid the hidden holograms glitch
+
+To face this glitch that affects 1.8, you should for example:
+* Use showTo(player) before setVisibleByDefault(false)
+* Not use hideTo(player) and showTo(player) in the same moment (in the same tick at at least)
+* In general, do not do things that hide and then show a hologram in the same moment.
