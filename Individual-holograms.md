@@ -28,7 +28,7 @@ visibilityManager.showTo(player);
 visibilityManager.setVisibleByDefault(false);
 ```
 
-Now, let's turn everything to the default:
+Now, let's bring everything back to the default values:
 ```java
 visibilityManager.setVisibleByDefault(true);
 visibilityManager.resetVisibilityAll();
