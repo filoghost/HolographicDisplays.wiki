@@ -5,6 +5,8 @@ This tutorial will teach you how to make individual holograms, and show/hide the
 * Showing a hologram to a player immediately after it has been hidden causes a **glitch**: the player will not be able to see the hologram. This only happens in 1.8. using showTo(player) before setVisibleByDefault(false) is preferable to avoid that glitch.
 
 
+***
+
 
 The primary tool is the [VisibilityManager](http://filoghost.me/HolographicDisplays/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html) of a hologram. You can retrieve it with this code:
 
