@@ -13,15 +13,24 @@ Hologram hologram = HologramsAPI.createHologram(player.getLocation());
 VisibilityManager visiblityManager = hologram.getVisibilityManager();
 ```
 
-With the VisibilityManager you can choose if all the players should see or not a hologram by default, and also set rules for individual players. By default a hologram will be visible by default to everyone. To hide a hologram to everyone except a player:
+With the VisibilityManager you can choose if all the players should see or not a hologram by default, and also set rules for individual players. By default a hologram will be visible by default to everyone. 
+Let's try to completely hide a hologram, for everyone:
+
 ```java
+// Hide the hologram to everyone
 visibilityManager.setVisibleByDefault(false);
-visibilityManager.showTo(player);
 ```
 
-Note that setting the default visibility doesn't clear all the player specific settings, this code would be valid too:
+Let's show it back:
+
 ```java
-// Show the hologram to a player only
+// Show the hologram to everyone
+visibilityManager.setVisibleByDefault(true);
+```
+
+To hide a hologram to everyone except a player:
+
+```java
 visibilityManager.showTo(player);
 visibilityManager.setVisibleByDefault(false);
 ```
