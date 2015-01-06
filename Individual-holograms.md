@@ -3,7 +3,7 @@ This tutorial will teach you how to make individual holograms, and show/hide the
 ## Warning
 * [**Protocol Lib**](http://dev.bukkit.org/bukkit-plugins/protocollib/) is strictly **required** for individual holograms to work.
 * **Glitch**: showing a hologram to a player immediately after it has been hidden causes the player not see the hologram. This only happens in 1.8.
-** Using showTo(player) before setVisibleByDefault(false) is preferable to avoid that glitch, and you should avoid hideTo(player) and showTo(player).
+* * Using showTo(player) before setVisibleByDefault(false) is preferable to avoid that glitch, and you should avoid hideTo(player) and showTo(player).
 
 
 ***
