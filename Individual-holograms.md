@@ -36,6 +36,6 @@ The second line clears all the player specific settings.
 ### How to avoid the hidden holograms glitch
 
 To face this glitch that affects 1.8, you should for example:
-* Use showTo(player) before setVisibleByDefault(false)
-* **NOT** use hideTo(player) and showTo(player) in the same moment (in the same ticks)
+* Use ```showTo(player)``` before ```setVisibleByDefault(false)```
+* **NOT** use ```hideTo(player)``` and ```showTo(player)``` in the same moment (in the same ticks)
 * In general, do not do things that hide and then show a hologram in the same moment.
