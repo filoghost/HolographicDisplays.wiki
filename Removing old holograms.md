@@ -8,9 +8,9 @@ You want to remove holograms created (by your plugin) more than 10 minutes ago. 
 public void deleteIfOld(Hologram hologram) {
 
 	long tenMinutesMillis = 10 * 60 * 1000; // Ten minutes in milliseconds
-	long creationElapsedMillis = System.currentTimeMillis() - hologram.getCreationTimestamp();
+	long elapsedMillis = System.currentTimeMillis() - hologram.getCreationTimestamp(); // Milliseconds elapsed from the creation of the hologram
 
-	if (creationElapsedMillis > tenMinutesMillis) {
+	if (elapsedMillis > tenMinutesMillis) {
 		hologram.delete();
 	}
 }
