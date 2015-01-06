@@ -1,4 +1,4 @@
-Welcome to the Holographic Displays wiki. Here you can find a useful list of tutorial on this plugin's API.
+Welcome to the **Holographic Displays wiki**. Here you can find a useful list of tutorial on this plugin's API.
 
 ## Useful links
 * [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
