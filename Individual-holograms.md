@@ -2,7 +2,7 @@ This tutorial will teach you how to make individual holograms, and show/hide the
 
 ### Warning
 * [**Protocol Lib**](http://dev.bukkit.org/bukkit-plugins/protocollib/) is strictly **required** for individual holograms to work.
-* **Glitch**: showing a hologram to a player immediately after it has been hidden causes the player not see the hologram. This only happens in 1.8. [(How to avoid the glitch)](https://github.com/filoghost/HolographicDisplays/wiki/Individual-holograms#how-to-avoid-the-hidden-holograms-glitch)
+* **Glitch**: showing a hologram to a player immediately after it has been hidden causes the player not see the hologram. This only happens in 1.8. [(How to avoid the glitch)](#how-to-avoid-the-hidden-holograms-glitch)
 
 ### The VisibilityManager
 The primary tool for individual holograms is the [VisibilityManager](http://filoghost.me/HolographicDisplays/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html) of a hologram. You can retrieve it with this code:
