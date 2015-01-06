@@ -21,6 +21,7 @@ public void deleteIfOld(Hologram hologram) {
 Now use this method in a repeating task, that examines all the holograms created by your plugin:
 ```java
 new BukkitRunnable() {
+
 	@Override
 	public void run() {
 		// Find the holograms created by your plugin
