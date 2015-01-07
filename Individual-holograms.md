@@ -10,6 +10,7 @@ The primary tool for individual holograms is the [VisibilityManager](http://filo
 ```java
 // Suppose to have a player obtained before
 Hologram hologram = HologramsAPI.createHologram(player.getLocation());
+// [...] Adding lines to the hologram, but you should do that after modifying the visibility
 VisibilityManager visiblityManager = hologram.getVisibilityManager();
 ```
 
