@@ -2,7 +2,7 @@ Welcome to the **Holographic Displays wiki**. Here you can find a useful list of
 
 ## Useful links
 * [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
-* [API only download](/API-download-page)
+* [API only download](API-download-page)
 * [API javadocs](http://filoghost.me/HolographicDisplays/)
 * [Thread on the Bukkit Forums](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
 
