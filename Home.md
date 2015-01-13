@@ -7,7 +7,7 @@ Welcome to the **Holographic Displays wiki**. Here you can find a useful list of
 * [Thread on the Bukkit Forums](http://forums.bukkit.org/threads/lib-holographic-displays-an-easy-way-to-manage-holograms.269886)
 
 
-If you're going to make a Bukkit plugin using this API please send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will your plugin to the list of plugins using Holographic Displays.
+If you're going to make a Bukkit plugin using this API please send me a PM on [Bukkit](http://dev.bukkit.org/profiles/filoghost) and I will add your plugin to the list of plugins using Holographic Displays.
 If you need help with this API, send me a PM.
 
 ## Tutorials
