@@ -20,4 +20,4 @@ If you need help with this API, send me a PM.
 * [[Individual holograms]]
 
 ## Video tutorials
-There are no video tutorials for v2 yet.
+There are no video tutorials for v2.x yet.
