@@ -1,9 +1,10 @@
 This basic tutorial will explain you how to check that HolographicDisplays is enabled (if stricly required) and how to create your first hologram.
 
  
-
-## 1) Always use the latest version
+## 1) Download and recommandations
 First of all, use the latest version of HolographicDisplays while coding and ask your plugin's users to do the same. The API is constantly being expanded, and some methods could be missing in previous versions.
+
+Download the API (without the actual plugin, to avoid being confused with plugin's classes): [click to download](https://www.dropbox.com/s/du97h0cvvpakxfx/HolographicDisplaysAPI.jar?dl=1)
 
 ## 2) Check if HolographicDisplays is enabled
 To use the API, you have to check if the plugin is installed and enabled. You can use the following code in your plugin.yml and in your onEnable() to check that the plugin is installed and **enabled**.
