@@ -14,6 +14,7 @@ hologram.insertItemLine(0, new ItemStack(Material.GRASS));
 ```
 
 This is how our hologram looks like now:
+
 ![Our hologram](http://i.imgur.com/l3QesRi.jpg)
 
 // To continue
