@@ -1,37 +1,20 @@
 _"hologram" is a Hologram object we've already created._
 
-**Always call `hologram.update()` after changing the lines**. List of methods (you can guess what they do):
+
+Let's start by adding ten lines to the hologram:
 ``` java
-hologram.addLine(String text)
+for (int i = 0; i < 10; i++) {
+	hologram.appendTextLine(Integer.toString(i));
+}
 ```
+
+Let's insert an item before the first line:
 ``` java
-hologram.removeLine(int index)
+	hologram.insertItemLine(0, new ItemStack(Material.GRASS));
 ```
-``` java
-hologram.setLine(int index, String text)
-```
-``` java
-hologram.insertLine(int beforeIndex, String text);
-```
-``` java
-hologram.clearLines();
-```
+
+// To continue
 
 **Notes:**
 * Indexes start from 0, as in normal arrays.
 * if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
-
- 
-
-``` java
-String[] lines = hologram.getLines()
-```
-
-* Returns a copy of the lines of the hologram. Editing this array will have no effect on the lines of the hologram.
-
- 
-
-``` java
-int amount = hologram.size()
-```
-Returns the amount of lines in the hologram.
