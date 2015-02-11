@@ -17,4 +17,4 @@ Let's insert an item before the first line:
 
 **Notes:**
 * Indexes start from 0, as in normal arrays.
-* if you specify an invalid index, the exception ArrayOutOfBoundsException will be raised.
+* if you specify an invalid index, an **ArrayOutOfBoundsException** will be raised.
