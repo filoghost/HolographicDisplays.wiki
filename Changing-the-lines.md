@@ -1,4 +1,4 @@
-_"hologram" is a Hologram object we've already created._
+_"hologram" is a Hologram object we've already created (read the basic tutorial if you haven't yet)._
 
 
 Let's start by adding ten lines to the hologram:
