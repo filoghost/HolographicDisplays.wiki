@@ -8,9 +8,10 @@ for (int i = 1; i <= 5; i++) {
 }
 ```
 
-Let's insert an item before the first line:
+Let's insert a bedrock block before the first line, then change it to grass:
 ``` java
-hologram.insertItemLine(0, new ItemStack(Material.GRASS));
+ItemLine itemLine = hologram.insertItemLine(0, new ItemStack(Material.BEDROCK));
+itemLine.setItemStack(new ItemStack(Material.GRASS));
 ```
 
 This is how our hologram looks like now:
