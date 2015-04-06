@@ -52,7 +52,6 @@ public void onEnable() {
 ```
 
  
-
 ## 3) Start using the API
 The API is a class called HologramsAPI, all the methods are static. With the method `createHologram(...)` you can create a hologram with some lines. The method returns the hologram just created.
 Example:
@@ -65,6 +64,7 @@ textLine = hologram.appendTextLine("A hologram line");
 
 Done! With just two lines of code you created a hologram. The TextLine object represents the line you added: it can be used to retrieve and modify the content of that line. Inserting a line before won't change its content: the TextLine is not related to the position of line inside the hologram.
 
+ 
 ## 4) Return types
 Before reading further tutorials, you should be aware that when you append or insert a line, an object is returned:
 
@@ -76,5 +76,6 @@ ItemLine itemLine1 = hologram.appendItemLine(new ItemStack(Material.STONE));
 ItemLine itemLine2 = hologram.insertItemLine(0, new ItemStack(Material.STONE));
 ```
 
+ 
 ## 5) What to do now?
 If you think this tutorial is enough, you may want to read the full API documentation, that is located [here](http://filoghost.me/HolographicDisplays/). The most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
