@@ -1,1 +1,1 @@
-[« Wiki Home](https://github.com/filoghost/HolographicDisplays/wiki)
+[« Back to Home](https://github.com/filoghost/HolographicDisplays/wiki)
