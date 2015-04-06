@@ -6,6 +6,7 @@ First of all, use the latest version of HolographicDisplays while coding and ask
 
 Download the API: [link to the page](API-download-page) (**without the actual plugin's classes**, to avoid being confused. It's just like downloading Bukkit instead of CraftBukkit)
 
+ 
 ## 2) Check if HolographicDisplays is enabled
 To use the API, you have to check if the plugin is installed and enabled. You can use the following code in your plugin.yml and in your onEnable() to check that the plugin is installed and **enabled**.
 
