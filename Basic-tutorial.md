@@ -66,3 +66,15 @@ Done! With just two lines of code you created a hologram. The TextLine object re
 
 ## 4) Full API documentation
 The full API documentation is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
+
+Before starting, you should be aware that these methods return the line object created:
+``` java
+TextLine textLine1 = hologram.appendTextLine("...");
+TextLine textLine2 = hologram.insertTextLine(0, "...");
+
+ItemLine itemLine1 = hologram.appendItemLine(new ItemStack(Material.STONE));
+ItemLine itemLine2 = hologram.insertItemLine(0, new ItemStack(Material.STONE));
+```
+
+## 4) What to do now?
+If you are familiar with Java and the Bukkit API, you may want to head directly to the full API documentation, that is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
