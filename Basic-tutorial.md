@@ -77,4 +77,4 @@ ItemLine itemLine2 = hologram.insertItemLine(0, new ItemStack(Material.STONE));
 ```
 
 ## 4) What to do now?
-If you are familiar with Java and the Bukkit API, you may want to head directly to the full API documentation, that is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
+If you think this tutorial is enough, you may want to read the full API documentation, that is located [here](http://filoghost.me/HolographicDisplays/). The most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
