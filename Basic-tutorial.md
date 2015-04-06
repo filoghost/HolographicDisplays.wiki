@@ -59,15 +59,14 @@ Example:
 Plugin plugin = ... // Your plugin's instance
 Location where = ... // A Location object
 Hologram hologram = HologramsAPI.createHologram(plugin, where);
-TextLine textLine = hologram.appendTextLine("A hologram line");
+textLine = hologram.appendTextLine("A hologram line");
 ```
 
 Done! With just two lines of code you created a hologram. The TextLine object represents the line you added: it can be used to retrieve and modify the content of that line. Inserting a line before won't change its content: the TextLine is not related to the position of line inside the hologram.
 
-## 4) Full API documentation
-The full API documentation is located [here](http://filoghost.me/HolographicDisplays/), the most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
+## 4) Return types
+Before reading further tutorials, you should be aware that when you append or insert a line, an object is returned:
 
-Before starting, you should be aware that these methods return the line object created:
 ``` java
 TextLine textLine1 = hologram.appendTextLine("...");
 TextLine textLine2 = hologram.insertTextLine(0, "...");
@@ -76,5 +75,5 @@ ItemLine itemLine1 = hologram.appendItemLine(new ItemStack(Material.STONE));
 ItemLine itemLine2 = hologram.insertItemLine(0, new ItemStack(Material.STONE));
 ```
 
-## 4) What to do now?
+## 5) What to do now?
 If you think this tutorial is enough, you may want to read the full API documentation, that is located [here](http://filoghost.me/HolographicDisplays/). The most relevant classes are ```HologramsAPI``` and the interface ```Hologram```.
