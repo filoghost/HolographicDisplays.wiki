@@ -1,7 +1,7 @@
 _"hologram" is a Hologram object we've already created (read the basic tutorial if you haven't yet)._
 
 
-Let's start by adding ten lines to the hologram:
+Let's start by adding five lines to the hologram:
 ``` java
 for (int i = 1; i <= 5; i++) {
 	hologram.appendTextLine(Integer.toString(i));
