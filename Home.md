@@ -14,6 +14,3 @@ Welcome to the **Holographic Displays wiki**. Here you can find a useful list of
 * [[Floating items]]
 * [[Power ups]] (for minigames)
 * [[Individual holograms]]
-
-## Video tutorials
-There are no video tutorials for v2.x yet.
