@@ -18,7 +18,8 @@ new BukkitRunnable() {
 		ticksRun++;
 		hologram.teleport(player.getLocation().add(0.0, 2.0, 0.0));
 
-		if (ticksRun > 100) { // 100 ticks = 5 seconds
+		// 100 ticks = 5 seconds
+		if (ticksRun > 100) {
 			hologram.delete();
 			cancel();
 		}
