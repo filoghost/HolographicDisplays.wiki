@@ -6,7 +6,7 @@ A hologram that follows a player above his head for 5 seconds.
 ```java
 // Suppose that we have already a Player object called "player"
 final Hologram hologram = HologramsAPI.createHologram(plugin, player.getLocation().add(0.0, 2.0, 0.0));
-hologram.appendTextLine("Chat > Message");
+hologram.appendTextLine("Chat > Hello World");
 
 new BukkitRunnable() {
 
