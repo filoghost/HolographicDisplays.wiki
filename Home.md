@@ -1,16 +1,1 @@
-Welcome to the **Holographic Displays wiki**. Here you can find a useful list of tutorial on the API.
-
-## Useful links
-* [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/holographic-displays)
-* [API download](API-download-page)
-* [API javadocs](https://ci.filoghost.me/job/HolographicDisplays/javadoc/index.html?com/gmail/filoghost/holographicdisplays/api/HologramsAPI.html)
-
-
-## Tutorials
-* [[Basic tutorial]] (Read this first)
-* [[Changing the lines]]
-* [[Moving holograms]]
-* [[Removing old holograms]]
-* [[Floating items]]
-* [[Power ups]] (for minigames)
-* [[Individual holograms]]
+Welcome to the **Holographic Displays wiki**. The intended use is for developers only, you can find the documentation for server owners [on Bukkit](https://dev.bukkit.org/projects/holographic-displays).
