@@ -33,7 +33,7 @@ public void onEnable() {
 		return;
 	}
 	
-	// Rest of the code
+	// ...
 }
 ```
 
@@ -47,7 +47,7 @@ private boolean useHolographicDisplays;
 public void onEnable() {
 	useHolographicDisplays = Bukkit.getPluginManager().isPluginEnabled("HolographicDisplays");
 
-	// Rest of the code
+	// ...
 }
 ```
 
