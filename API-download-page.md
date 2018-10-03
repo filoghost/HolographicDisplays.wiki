@@ -2,4 +2,4 @@ This is where you can download the latest Holographic Displays API, **without th
 
 **Note**: BackendAPI is an internal class, do not use it.
 
-**Download API** (latest version): [direct download](https://ci.filoghost.me/job/HolographicDisplays/lastSuccessfulBuild/artifact/HolographicDisplaysAPI.jar)
+**Download API** (latest version): [Jenkins](https://ci.filoghost.me/job/HolographicDisplays/)
