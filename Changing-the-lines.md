@@ -15,7 +15,7 @@ itemLine.setItemStack(new ItemStack(Material.GRASS));
 
 This is how our hologram looks like now:
 
-![Our hologram](http://i.imgur.com/l3QesRi.jpg)
+![Modified hologram](https://filoghost.me/data/holographic-displays/api-examples/editing-hologram-1.jpg)
 
 We want to change the last line with a sponge now:
 
@@ -26,7 +26,7 @@ hologram.appendItemLine(new ItemStack(Material.SPONGE));
 
 Result:
 
-![Final result](http://i.imgur.com/Br36Poe.jpg)
+![Final result](https://filoghost.me/data/holographic-displays/api-examples/editing-hologram-2.jpg)
 
 Use the javadocs to see all the methods. These are just some basic ones.
 
