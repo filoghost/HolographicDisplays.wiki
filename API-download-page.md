@@ -1,5 +1,3 @@
-This is where you can download the latest Holographic Displays API, **without the internal plugin's classes**. It's just like downloading Bukkit instead of CraftBukkit, you will avoid getting confused and importing the wrong classes.
+If you don't use Maven (instructions for Maven are on the [main page](https://github.com/filoghost/HolographicDisplays)) you can download the JAR file that contains the Holographic Displays API [here](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/lastSuccessfulBuild/com.gmail.filoghost.holographicdisplays$holographicdisplays-api/).
 
 **Note**: BackendAPI is an internal class, do not use it.
-
-**Download API** (latest version): [Jenkins](https://ci.filoghost.me/job/HolographicDisplays/)
