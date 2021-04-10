@@ -8,5 +8,5 @@
 * [Example: Power Ups](https://github.com/filoghost/HolographicDisplays/wiki/Power-Ups)
 
 ## Useful Links
-* [API-Only Download](https://github.com/filoghost/HolographicDisplays/wiki/API-download-page)
+* [API direct download](https://github.com/filoghost/HolographicDisplays/wiki/API-download-page)
 * [API Javadocs](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/javadoc/index.html?com/gmail/filoghost/holographicdisplays/api/HologramsAPI.html)
