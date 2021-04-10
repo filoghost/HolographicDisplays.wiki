@@ -1,8 +1,8 @@
 ![Final result](https://filoghost.me/data/holographic-displays/api-examples/powerup.jpg)
 
-Also check [this example plugin](https://github.com/filoghost/HolographicDisplays/blob/master/Example/PowerUps/src/main/java/com/gmail/filoghost/example/powerups/PowerUps.java) to learn how to create power ups.
-
 A power up is very simple, is made of a hologram with two lines. You can assign a PickupHandler to the floating item, that is triggered when a player picks it up.
+
+Also check [this example plugin](https://github.com/filoghost/HolographicDisplays/blob/master/Example/PowerUps/src/main/java/com/gmail/filoghost/example/powerups/PowerUps.java) to learn how to create power ups.
 
 ## Example
 A power up (Blaze Powder) that gives fire resistance when is collected.
