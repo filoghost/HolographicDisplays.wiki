@@ -9,4 +9,4 @@
 
 ## Useful Links
 * [API direct download](https://github.com/filoghost/HolographicDisplays/wiki/API-download-page)
-* [API Javadocs](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/javadoc/index.html?com/gmail/filoghost/holographicdisplays/api/HologramsAPI.html)
+* [API Javadocs](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/me/filoghost/holographicdisplays/api/HolographicDisplaysAPI.html)
