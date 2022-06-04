@@ -57,8 +57,9 @@ The main API class is HolographicDisplaysAPI. With the method `createHologram(..
 Example:
 ```java
 Plugin plugin = ... // Your plugin's instance
-Location where = ... // A Location object
-Hologram hologram = HolographicDisplaysAPI.createHologram(plugin, where);
+Location where = ... // The location where the hologram will be placed
+HolographicDisplaysAPI api = HolographicDisplaysAPI.get(plugin); // The API instance for your plugin
+Hologram hologram = api.createHologram(plugin, where);
 TextHologramLine textLine = hologram.getLines().appendText("A hologram line");
 ```
 
