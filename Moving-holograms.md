@@ -5,8 +5,9 @@ A hologram that follows a player above his head for 5 seconds.
 
 ```java
 // Suppose that we have already a Player object called "player"
-final Hologram hologram = HologramsAPI.createHologram(plugin, player.getLocation().add(0.0, 2.0, 0.0));
-hologram.appendTextLine("Chat > Hello World");
+HolographicDisplaysAPI api = HolographicDisplaysAPI.get(plugin);
+final Hologram hologram = api.createHologram(player.getLocation().add(0.0, 2.0, 0.0));
+hologram.getLines().appendText("Chat > Hello World");
 
 new BukkitRunnable() {
 
@@ -16,7 +17,7 @@ new BukkitRunnable() {
 	@Override
 	public void run() {
 		ticksRun++;
-		hologram.teleport(player.getLocation().add(0.0, 2.0, 0.0));
+		hologram.setPosition(player.getLocation().add(0.0, 2.0, 0.0));
 
 		// 100 ticks = 5 seconds
 		if (ticksRun > 100) {
