@@ -3,13 +3,13 @@ _"hologram" is a Hologram object we've already created (read the basic tutorial 
 Let's start by adding five lines to the hologram:
 ``` java
 for (int i = 1; i <= 5; i++) {
-	hologram.appendTextLine(Integer.toString(i));
+	hologram.getLines().appendText(Integer.toString(i));
 }
 ```
 
 Let's insert a bedrock block before the first line, then change it to grass:
 ``` java
-ItemLine itemLine = hologram.insertItemLine(0, new ItemStack(Material.BEDROCK));
+ItemLine itemLine = hologram.getLines().insertItem(0, new ItemStack(Material.BEDROCK));
 itemLine.setItemStack(new ItemStack(Material.GRASS));
 ```
 
@@ -20,8 +20,8 @@ This is how our hologram looks like now:
 We want to change the last line with a sponge now:
 
 ``` java
-hologram.removeLine(hologram.size() - 1); // Remember how arrays work, it's the same here
-hologram.appendItemLine(new ItemStack(Material.SPONGE));
+hologram.getLines().remove(hologram.size() - 1); // Remember how arrays work, it's the same here
+hologram.getLines().appendItem(new ItemStack(Material.SPONGE));
 ```
 
 Result:
