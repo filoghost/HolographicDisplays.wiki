@@ -6,8 +6,9 @@ A floating melon block created above a player's head, 5 seconds later the melon 
 ```java
 Location loc = player.getLocation().add(0.0, 2.0, 0.0);
 ItemStack itemStack = new ItemStack(Material.MELON_BLOCK);
-final Hologram hologram = HologramsAPI.createHologram(plugin, loc);
-ItemLine itemLine = hologram.appendItemLine(itemStack);
+HolographicDisplaysAPI api = HolographicDisplaysAPI.get(plugin);
+final Hologram hologram = api.createHologram(loc);
+ItemHologramLine itemLine = hologram.getLines().appendItem(itemStack);
 
 new BukkitRunnable() {
 	@Override
