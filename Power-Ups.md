@@ -13,11 +13,13 @@ Location where = ... // Suppose you have a random location in your minigame
 String text = ChatColor.GOLD  + "" + ChatColor.BOLD + "Fire Resistance";
 ItemStack icon = new ItemStack(Material.BLAZE_POWDER);
 
-final Hologram hologram = HologramsAPI.createHologram(this, where.add(0.0, 0.6, 0.0));
-hologram.appendTextLine(text);
-ItemLine itemLine = hologram.appendItemLine(icon);
+HolographicDisplaysAPI api = HolographicDisplaysAPI.get(this);
+final Hologram hologram = api.createHologram(where.add(0.0, 0.6, 0.0));
+hologram.getLines().appendText(text);
+ItemHologramLine itemLine = hologram.getLines().appendItem(icon);
 
-itemLine.setPickupHandler((Player player) -> {
+itemLine.setPickupListener((HologramLinePickupEvent pickupEvent) -> {
+	Player player = pickupEvent.getPlayer();
 	
 	// Play a sound
 	player.playSound(player.getLocation(), Sound.LEVEL_UP, 1F, 2F);
