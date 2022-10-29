@@ -1,4 +1,3 @@
-## [Home](https://github.com/filoghost/HolographicDisplays/wiki)
 * [API Javadocs](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/me/filoghost/holographicdisplays/api/HolographicDisplaysAPI.html)
 * [Basic Tutorial](https://github.com/filoghost/HolographicDisplays/wiki/Basic-tutorial)
 * [Editing Holograms](https://github.com/filoghost/HolographicDisplays/wiki/Changing-the-lines)
