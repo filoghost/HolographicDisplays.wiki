@@ -1,3 +1,0 @@
-If you don't use Maven (instructions for Maven are on the [README.md](https://github.com/filoghost/HolographicDisplays/blob/master/README.md) you can download the JAR file that contains the Holographic Displays API [here](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/lastSuccessfulBuild/me.filoghost.holographicdisplays$holographicdisplays-api/).
-
-**Note**: BackendAPI is an internal class, do not use it.
