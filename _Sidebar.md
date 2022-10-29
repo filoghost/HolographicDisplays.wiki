@@ -1,11 +1,8 @@
 ## [Home](https://github.com/filoghost/HolographicDisplays/wiki)
+* [API Javadocs](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/me/filoghost/holographicdisplays/api/HolographicDisplaysAPI.html)
 * [Basic Tutorial](https://github.com/filoghost/HolographicDisplays/wiki/Basic-tutorial)
 * [Editing Holograms](https://github.com/filoghost/HolographicDisplays/wiki/Changing-the-lines)
 * [Moving Holograms](https://github.com/filoghost/HolographicDisplays/wiki/Moving-holograms)
 * [Floating Items](https://github.com/filoghost/HolographicDisplays/wiki/Floating-items)
 * [Individual Holograms](https://github.com/filoghost/HolographicDisplays/wiki/Individual-holograms)
 * [Example: Power Ups](https://github.com/filoghost/HolographicDisplays/wiki/Power-Ups)
-
-## Useful Links
-* [API direct download](https://github.com/filoghost/HolographicDisplays/wiki/API-download-page)
-* [API Javadocs](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/me/filoghost/holographicdisplays/api/HolographicDisplaysAPI.html)
