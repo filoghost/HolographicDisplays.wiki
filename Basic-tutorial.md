@@ -2,7 +2,7 @@ This basic tutorial will explain you how to check that HolographicDisplays is en
 
  
 ## 1) Download and recommandations
-See the main [README.md](https://github.com/filoghost/HolographicDisplays/blob/master/README.md) if you use Maven or Gradle. Otherwise, you can directly download the compiled API JAR file [here](https://repo.codemc.io/service/rest/repository/browse/maven-public/me/filoghost/holographicdisplays/holographicdisplays-api/) (not recommended).
+See the main [README.md](https://github.com/filoghost/HolographicDisplays/blob/master/README.md) if you use Maven or Gradle. Alternatively, you can directly download the JAR file [here](https://repo.codemc.io/service/rest/repository/browse/maven-public/me/filoghost/holographicdisplays/holographicdisplays-api/) (not recommended).
 
 Use the latest version of HolographicDisplays while coding and ask your users to do the same. The API can change, and some methods could be missing in previous versions.
 
