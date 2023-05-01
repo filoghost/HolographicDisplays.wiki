@@ -25,5 +25,6 @@ new BukkitRunnable() {
 			cancel();
 		}
 	}
+
 }.runTaskTimer(plugin, 1L, 1L);
 ```
